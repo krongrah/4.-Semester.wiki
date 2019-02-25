@@ -44,10 +44,10 @@ Opnå en forståelse for komponenter inden opmøde
 **Fremmøde:**
 
 *Mødt:*
-alle
+
 
 *Fraværende:*
-ingen
+
 
 **Resume:**
 
