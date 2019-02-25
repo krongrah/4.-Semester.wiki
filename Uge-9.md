@@ -2,7 +2,7 @@ Formål:
 
 Problemer:
 
-#Mandag
+# Mandag
 
 **Lokation:**
 Pavillion
@@ -28,7 +28,7 @@ ingen
 * Identificeret komponenenter
 * Formuleret user-stories
 
-#Torsdag
+# Torsdag
 
 **Lokation:**
 Pavillion
