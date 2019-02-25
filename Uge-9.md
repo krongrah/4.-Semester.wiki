@@ -28,6 +28,30 @@ ingen
 * Identificeret komponenenter
 * Formuleret user-stories
 
+#Torsdag
+
+**Lokation:**
+Pavillion
+
+**Forberedelse:**
+Opnå en forståelse for komponenter inden opmøde
+
+**Dagsorden:**
+* Udfærdige high-level komponent diagram for at opnå en forståelse for hvordan komponenterne interagerer med hinanden
+* Tage stilling til om der skal bruges OSGi eller Netbeans Module System
+* Udfærdige Use case diagram
+
+**Fremmøde:**
+
+*Mødt:*
+alle
+
+*Fraværende:*
+ingen
+
+**Resume:**
+
+
 # Vejledermøde
 
 **Agenda:**
