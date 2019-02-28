@@ -59,6 +59,8 @@ Opnå en forståelse for komponenter inden møde
 **Resume:**
 * Har lavet et komponent diagram, skal ses yderligere på. Eventuelt kan Jan tage stilling til det.
 * Det blev besluttet at bruge Netbeans Module System
+* Use case diagram blev besluttet unødvendigt og derfor ikke lavet
+* Der blev udfærdiget beskrivelser af interfaces
 
 # Vejledermøde
 
