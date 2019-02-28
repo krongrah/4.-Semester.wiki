@@ -61,6 +61,7 @@ Opnå en forståelse for komponenter inden møde
 * Det blev besluttet at bruge Netbeans Module System
 * Use case diagram blev besluttet unødvendigt og derfor ikke lavet
 * Der blev udfærdiget beskrivelser af interfaces
+* Præsentation slides blev lavet
 
 # Vejledermøde
 
