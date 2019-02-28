@@ -41,7 +41,7 @@ Pavillion
 10:00
 
 **Forberedelse:**
-Opnå en forståelse for komponenter inden opmøde
+Opnå en forståelse for komponenter inden møde
 
 **Dagsorden:**
 * Udfærdige high-level komponent diagram for at opnå en forståelse for hvordan komponenterne interagerer med hinanden
@@ -51,13 +51,14 @@ Opnå en forståelse for komponenter inden opmøde
 **Fremmøde:**
 
 *Mødt:*
-
+Alle
 
 *Fraværende:*
-
+Ingen
 
 **Resume:**
-
+Har lavet et komponent diagram, skal ses yderligere på. Eventuelt kan Jan tage stilling til det.
+Det blev besluttet at bruge Netbeans Modul System
 
 # Vejledermøde
 
@@ -68,3 +69,4 @@ Ingen
 * Backlog
 * Introduktion til projektet
 * Komponent framework
+* Netbeans modul system eller OSGi
