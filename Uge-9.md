@@ -51,14 +51,14 @@ Opnå en forståelse for komponenter inden møde
 **Fremmøde:**
 
 *Mødt:*
-Alle
+* Alle
 
 *Fraværende:*
-Ingen
+* Ingen
 
 **Resume:**
-Har lavet et komponent diagram, skal ses yderligere på. Eventuelt kan Jan tage stilling til det.
-Det blev besluttet at bruge Netbeans Modul System
+* Har lavet et komponent diagram, skal ses yderligere på. Eventuelt kan Jan tage stilling til det.
+* Det blev besluttet at bruge Netbeans Modul System
 
 # Vejledermøde
 
