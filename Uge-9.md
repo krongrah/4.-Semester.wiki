@@ -7,6 +7,8 @@ Problemer:
 **Lokation:**
 Pavillion
 
+**Tid:**
+
 **Forberedelse:**
 Ingen
 
@@ -32,6 +34,8 @@ ingen
 
 **Lokation:**
 Pavillion
+
+**Tid:**
 
 **Forberedelse:**
 Opnå en forståelse for komponenter inden opmøde
@@ -61,4 +65,3 @@ Ingen
 * Backlog
 * Introduktion til projektet
 * Komponent framework
-
