@@ -8,6 +8,7 @@ Problemer:
 Pavillion
 
 **Tid:**
+Efter møde
 
 **Forberedelse:**
 Ingen
@@ -34,8 +35,10 @@ ingen
 
 **Lokation:**
 Pavillion
+Ø5-616B-2
 
 **Tid:**
+10:00
 
 **Forberedelse:**
 Opnå en forståelse for komponenter inden opmøde
