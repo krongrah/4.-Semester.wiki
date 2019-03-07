@@ -11,7 +11,7 @@ Problemer:
 kl 12:00
 
 **Forberedelse:**
-Ingen
+* Ingen
 
 **Dagsorden:**
 * Core og Common fra asteroids til projektet
@@ -36,7 +36,7 @@ Ingen
 kl 12:00
 
 **Forberedelse:**
-Ingen
+* Ingen
 
 **Dagsorden:**
 * Ingen
