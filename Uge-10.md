@@ -5,13 +5,13 @@ Problemer:
 # Mandag
 
 **Lokation:**
-* Ø5-700B-2
+Ø5-700B-2
 
 **Tid:**
-* kl 12:00
+kl 12:00
 
 **Forberedelse:**
-* Ingen
+Ingen
 
 **Dagsorden:**
 * Core og Common fra asteroids til projektet
@@ -19,10 +19,10 @@ Problemer:
 **Fremmøde:**
 
 *Mødt:*
-* Alle
+Alle
 
 *Fraværende:*
-* Ingen
+Ingen
 
 **Resume:**
 * Fik lagt en slags 'start kode' til projektet
@@ -30,13 +30,13 @@ Problemer:
 # Torsdag
 
 **Lokation:**
-* Ø4-616B-2
+Ø4-616B-2
 
 **Tid:**
-* kl 12:00
+kl 12:00
 
 **Forberedelse:**
-* Ingen
+Ingen
 
 **Dagsorden:**
 * Ingen
@@ -44,10 +44,10 @@ Problemer:
 **Fremmøde:**
 
 * Mødt:*
-* Alle
+Alle
 
 *Fraværende:*
-* Ingen
+Ingen
 
 **Resume:**
 
