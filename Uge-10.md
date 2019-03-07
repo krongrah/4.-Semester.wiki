@@ -5,50 +5,50 @@ Problemer:
 # Mandag
 
 **Lokation:**
-Ø5-700B-2
+* Ø5-700B-2
 
 **Tid:**
-*kl 12:00
+* kl 12:00
 
 **Forberedelse:**
-Ingen
+* Ingen
 
 **Dagsorden:**
-*Vejleder møde
-*Core og Common fra asteroids til projektet
+* Vejleder møde
+* Core og Common fra asteroids til projektet
 
 **Fremmøde:**
 
 *Mødt:*
-*Alle
+* Alle
 
 *Fraværende:*
-*Ingen
+* Ingen
 
 **Resume:**
-*Fik lagt en slags 'start kode' til projektet
+* Fik lagt en slags 'start kode' til projektet
 
 # Torsdag
 
 **Lokation:**
-*Ø4-616B-2
+* Ø4-616B-2
 
 **Tid:**
-*kl 12:00
+* kl 12:00
 
 **Forberedelse:**
-*Ingen
+* Ingen
 
 **Dagsorden:**
-*Ingen
+* Ingen
 
 **Fremmøde:**
 
-*Mødt:*
-*Alle
+* Mødt:*
+* Alle
 
 *Fraværende:*
-*Ingen
+* Ingen
 
 **Resume:**
 
