@@ -39,7 +39,8 @@ kl 12:00
 * Ingen
 
 **Dagsorden:**
-* Ingen
+* Arbejde videre på "kode-skelettet", sætte common op som er tilgængelig for alle
+* 
 
 **Fremmøde:**
 
