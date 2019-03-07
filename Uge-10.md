@@ -14,7 +14,6 @@ Problemer:
 * Ingen
 
 **Dagsorden:**
-* Vejleder møde
 * Core og Common fra asteroids til projektet
 
 **Fremmøde:**
