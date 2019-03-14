@@ -9,3 +9,11 @@ Lav sprints / iterations således der kan gøres status til vejledermøderne i f
 Skriv tests til programmet (Det bliver en del af portefølje øvelserne også) 
 
 Muligvis problemer med assets (Re)
+
+# Uge 12
+
+## Vejledermøde
+**Spørgsmål til jan:** 
+
+* Hvordan håndtere vi bedst vores assests i forhold til placering af resourcer etc? 
+*
