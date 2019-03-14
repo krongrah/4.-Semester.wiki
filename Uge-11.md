@@ -46,7 +46,7 @@ Ydermere er der blevet diskuteret omkring nogle designmæssige valg i forhold ti
 
 **Fremmøde:**
 
-* Mødt:*
+* Mødt: Alle
 
 
 *Fraværende:*
