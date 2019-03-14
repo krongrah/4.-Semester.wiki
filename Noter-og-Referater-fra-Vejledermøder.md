@@ -17,3 +17,7 @@ Muligvis problemer med assets (Re)
 
 * Hvordan håndtere vi bedst vores assests i forhold til placering af resourcer etc? 
 *
+
+**Svar fra Jan:**
+
+**Vejledermøde referat:**
