@@ -54,4 +54,7 @@ Ydermere er der blevet diskuteret omkring nogle designmæssige valg i forhold ti
 
 **Resume:**
 
+Gennemgående diskussion omkring implementering af asset håndtering. Stadig megen tvivl om hvorvidt det skal gøres, og tages derfor op på næste vejledermøde. 
+Mindre implementationer af map, core og sprites. 
+
 
