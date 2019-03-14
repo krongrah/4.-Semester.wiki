@@ -15,8 +15,11 @@ Muligvis problemer med assets (Re)
 ## Vejledermøde
 **Spørgsmål til jan:** 
 
-* Hvordan håndtere vi bedst vores assests i forhold til placering af resourcer etc? 
-*
+* Hvordan håndtere vi bedst vores assests i forhold til placering af ressourcer etc? (Vi har prøvet med libgdx assetmanager uden held) 
+
+* Hvorfor kan vi ikke udkommentere platform dependency i pom.xml for application i et maven netbeans modul projekt?
+
+* Hvordan håndtere vi forskellige stadier af vores sprites?  
 
 **Svar fra Jan:**
 
